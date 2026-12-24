@@ -1,6 +1,4 @@
-# Hi, I’m Molly 👋
-
-*Marketer by profession, builder by curiosity.*
+![Hi, I’m Molly — Marketer by profession, builder by curiosity.](./molly-banner.png)
 
 I work on social media growth for AI tools that help researchers create scientific illustrations. My work ranges from planning short videos and collaborating with creators to running paid campaigns.
 
